@@ -1,0 +1,20 @@
+name: bt_switch
+description: Bluetooth PAN gRPC switch
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  grpc: ^4.0.0
+  protobuf: ^4.0.0
+  multicast_dns: ^0.3.2
+
+flutter:
+  uses-material-design: true
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/
